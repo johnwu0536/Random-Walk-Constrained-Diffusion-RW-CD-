@@ -1,0 +1,28 @@
+# Core dependencies for RW-CD
+# Compatible with Ubuntu 20.04, Python 3.8, CUDA 11.x/12.x
+
+# PyTorch (for CUDA 11.8 - adjust based on your CUDA version)
+torch==2.0.1
+torchvision==0.15.2
+torchaudio==2.0.2
+
+# For CUDA 11.8, install with:
+# pip install torch==2.0.1 torchvision==0.15.2 torchaudio==2.0.2 --index-url https://download.pytorch.org/whl/cu118
+
+# Scientific computing
+numpy==1.24.3
+scipy==1.10.1
+
+# Data handling
+h5py==3.8.0
+
+# Visualization
+matplotlib==3.7.1
+seaborn==0.12.2
+
+# Logging and monitoring
+tensorboard==2.13.0
+tqdm==4.65.0
+
+# Utilities
+pyyaml==6.0
